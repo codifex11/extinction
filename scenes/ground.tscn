@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://b5pwnh1tmyrnl"]
+
+[ext_resource type="Texture2D" uid="uid://bhba7pc02f0jc" path="res://assets/loop.png" id="1_pybca"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_te2nw"]
+size = Vector2(1149, 129)
+
+[node name="Ground" type="StaticBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, 519)
+scale = Vector2(0.45156246, 1.016)
+texture = ExtResource("1_pybca")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(580, 580)
+shape = SubResource("RectangleShape2D_te2nw")
